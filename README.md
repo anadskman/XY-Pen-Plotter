@@ -1,4 +1,5 @@
 # XY Pen Plotter
+<img width="2560" height="1052" alt="ee8525d2-eddb-4ada-9c49-b861ac378a01" src="https://github.com/user-attachments/assets/d32ae790-8754-4979-8f8e-b6f91852d028" />
 
 ## About the Project
 
