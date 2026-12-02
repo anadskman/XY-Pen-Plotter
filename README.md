@@ -48,23 +48,32 @@ The plan is to use existing software rather than write everything from scratch.
 The firmware will need to be configured for CoreXY movement, homing, motor steps and the pen-lifting mechanism.
 
 ## BOM
-| Name          | Description                                                       | QTY | Cost(EUR)  | Link |
-|-----------------|-------------------------------------------------------------------|-----|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| M6 Heat Inserts |                                                                   | 1   | 4.12       | https://www.aliexpress.com/item/1005004535859664.html?aem_p4p_detail=2026120111504619229679962391140003621114&pdp_ext_f=%7B%22order%22%3A%224024%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&search_p4p_id=2026120111504619229679962391140003621114_4 |
-| M5 Bolts        |                                                                   | 1   | 1.80       | https://www.aliexpress.com/item/1005013615608907.html?pdp_ext_f=%7B%22order%22%3A%22-1%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D |
-| Pin Headers     |                                                                   | 1   | 3.48       | https://www.aliexpress.com/item/1005009909562312.html?pdp_ext_f=%7B%22order%22%3A%22311%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D |
-| Nema 17         |                                                                   | 2   | 12.56      | https://www.aliexpress.com/item/1005010089137496.html?pdp_ext_f=%7B%22order%22%3A%222037%22%2C%22eval%22%3A%221%22%2C%22orig_sl_item_id%22%3A%221005010089137496%22%2C%22orig_item_id%22%3A%221005009109261550%22%2C%22fromPage%22%3A%22search%22%7D |
-| Stop Button     |                                                                   | 1   | 1.74       | https://www.aliexpress.com/item/1005013374725560.html?pdp_ext_f=%7B%22order%22%3A%221%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D |
-| LM2596 Buck Con |                                                                   | 1   | 0.61       | https://www.aliexpress.com/item/1005009707539254.html?pdp_ext_f=%7B%22order%22%3A%2210%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D |
-| Optical Endstop |                                                                   | 1   | 1.70       | https://www.aliexpress.com/item/32852113543.html?pdp_ext_f=%7B%22order%22%3A%2226%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D |
-| Perfboard       |                                                                   | 1   | 3.17       | https://www.aliexpress.com/item/1005006072226767.html?aem_p4p_detail=2026112805384615036060688755520001413494&pdp_ext_f=%7B%22order%22%3A%22224%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&search_p4p_id=2026112805384615036060688755520001413494_13 |
-| Esp32 Dev       |                                                                   | 1   | 4.97       | https://www.aliexpress.com/item/1005010243973125.html?spm=a2g0o.cart.0.0.26ce38daONk9eu&mp=1&pdp_npi=6%40dis%21EUR%21EUR%205.59%21EUR%204.97%21%21EUR%204.88%21%21%21%400b8848e317961552490672363e0f61%2112000051658431217%21ct%21IE%212650473942%21%211%210%21 |
-| MGN15H 550mm    |                                                                   | 1   | 26.28      | https://www.aliexpress.com/item/1005002992503189.html?spm=a2g0o.cart.0.0.26ce38dalFmQz4&mp=1&pdp_npi=6%40dis%21EUR%21EUR%2048.66%21EUR%2026.28%21%21EUR%2024.75%21%21%21%400b8848e317961553642485598e0f61%2112000025104955257%21ct%21IE%212650473942%21%211%210%21 |
-| MGN12H 450mm    |                                                                   | 2   | 16.60      | https://www.aliexpress.com/item/1005003696820721.html?spm=a2g0o.cart.0.0.26ce38dalFmQz4&mp=1&pdp_npi=6%40dis%21EUR%21EUR%2030.75%21EUR%2016.60%21%21EUR%2015.64%21%21%21%400b8848e317961553642485598e0f61%2112000026841821259%21ct%21IE%212650473942%21%212%210%21 |
-| 2040V 550mm     |                                                                   | 5   | 12.34      | https://www.aliexpress.com/item/1005004679698586.html?spm=a2g0o.cart.0.0.26ce38daPoEf6Q&mp=1&pdp_npi=6%40dis%21EUR%21EUR%2024.67%21EUR%2012.34%21%21EUR%2011.62%21%21%21%400b8848e317961556229614283e0f61%2112000030075377745%21ct%21IE%212650473942%21%215%210%21 |
-| _Import Fees_   |                                                                   |     | _61.58_    | |
-| _Shipping_      |                                                                   |     | _6.71_     | |
-| Total           | _A little lower as Discounts are currently applied until dec 3rd_ |     | **236.77** | |
+| Name | Description | QTY | Cost (EUR) | Link |
+|---|---|:---:|:---:|---|
+| M6 Heat Inserts | Threaded brass inserts for securing removable printed components | 1 | 4.12 | [AliExpress](https://www.aliexpress.com/item/1005004535859664.html) |
+| M5 Bolts | Fasteners for mounting brackets, extrusions and mechanical components | 1 | 1.80 | [AliExpress](https://www.aliexpress.com/item/1005013615608907.html) |
+| Pin Headers | Removable electrical connections for the ESP32 and stepper drivers | 1 | 3.48 | [AliExpress](https://www.aliexpress.com/item/1005009909562312.html) |
+| NEMA 17 | Stepper motors for the CoreXY X and Y movement | 2 | 12.56 | [AliExpress](https://www.aliexpress.com/item/1005010089137496.html) |
+| Stop Button | Emergency stop button for stopping the machine | 1 | 1.74 | [AliExpress](https://www.aliexpress.com/item/1005013374725560.html) |
+| LM2596 Buck Converter | Steps down 24V input to 5V for the ESP32 and other electronics | 1 | 0.61 | [AliExpress](https://www.aliexpress.com/item/1005009707539254.html) |
+| Optical Endstop | Optical sensor used for Z-axis homing | 1 | 1.70 | [AliExpress](https://www.aliexpress.com/item/32852113543.html) |
+| Perfboard | Used to assemble the electronics without ordering a custom PCB | 1 | 3.17 | [AliExpress](https://www.aliexpress.com/item/1005006072226767.html) |
+| ESP32 DevKit | Main controller running FluidNC and controlling the motors and sensors | 1 | 4.97 | [AliExpress](https://www.aliexpress.com/item/1005010243973125.html) |
+| MGN15H 550mm | Linear rail and carriage for the X-axis, providing support for the moving tool assembly | 1 | 26.28 | [AliExpress](https://www.aliexpress.com/item/1005002992503189.html) |
+| MGN12H 450mm | Linear rails and carriages for the Y-axis gantry movement | 2 | 16.60 | [AliExpress](https://www.aliexpress.com/item/1005003696820721.html) |
+| 2040V 550mm | Aluminium extrusions used for the frame and moving gantry | 5 | 12.34 | [AliExpress](https://www.aliexpress.com/item/1005004679698586.html) |
+| Limit Switches | Mechanical endstop switches for X and Y homing | 2 | Owned | |
+| DRV8825 Drivers | Stepper motor drivers for the two CoreXY motors and Z-axis motor | 3 | Owned | |
+| Leadscrew | T8 threaded rod used to move the Z-axis vertically | 1 | Owned | |
+| T8 Nut | Brass nut that travels along the leadscrew to move the Z-axis | 1 | Owned | |
+| Smooth Rods | 8mm guide rods for the Z-axis linear movement | 2 | Owned | |
+| Linear Bearings | LM8UU bearings that slide along the smooth rods | 4 | Owned | |
+| NEMA 17 Stepper | Stepper motor used to drive the Z-axis leadscrew | 1 | Owned | |
+| Leadscrew Coupler | Connects the Z-axis stepper motor shaft to the T8 leadscrew | 1 | Owned | |
+| Import Fees | | | 61.58 | |
+| Shipping | | | 6.71 | |
+| **Total** | *The total is based on the current discounts, which are due to end on December 3rd. Owned components are excluded from the purchase cost.* | | **236.77** | |
+
 
 ## Gallery
 
